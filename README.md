@@ -1,3 +1,3 @@
-# Carteira
+# Acumulo
 
-[Baixar o app para Android](https://github.com/kevinlucas323/carteira-app/releases/latest/download/carteira.apk)
+[Baixar o app para Android](https://github.com/kevinlucas323/carteira-app/releases/latest/download/acumulo.apk)
